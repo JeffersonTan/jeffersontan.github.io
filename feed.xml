@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+    <title>Jefferson Tan&#x27;s Webpage</title>
+    <link href="https://jeffersontan.xyz/feed.xml" rel="self" />
+    <link href="https://jeffersontan.xyz" />
+    <updated>2025-08-22T01:52:42+07:00</updated>
+    <author>
+        <name>Jefferson Tan</name>
+    </author>
+    <id>https://jeffersontan.xyz</id>
+
+    <entry>
+        <title>Life Update #1</title>
+        <author>
+            <name>Jefferson Tan</name>
+        </author>
+        <link href="https://jeffersontan.xyz/life-update-1/"/>
+        <id>https://jeffersontan.xyz/life-update-1/</id>
+
+        <updated>2025-08-16T01:54:58+07:00</updated>
+            <summary>
+                <![CDATA[
+                    <p>I suppose this will be the first life update for my blog post.</p>
+
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>I suppose this will be the first life update for my blog post.</p>
+<hr>
+<div class="post__toc">
+<h3>Table of Contents</h3>
+<ul>
+<li><a href="#mcetoc_1j36u30fc5">Where was I?</a></li>
+<li><a href="#mcetoc_1j36u9ivnq">Where am I now?</a></li>
+<li><a href="#mcetoc_1j36u9ivnr">Where will I be?</a></li>
+</ul>
+</div>
+<h1 id="mcetoc_1j36u30fc5">Where was I?</h1>
+<p>It's been a pretty long journey, I've done many things yet also feel like I haven't done enough. Had some ups and downs; But hey, I'm still breathing, so that's what matters... right?</p>
+<h1 id="mcetoc_1j36u9ivnq">Where am I now?</h1>
+<p>Currently kind of stuck in a dead-end job, but I'm also slowly trying to improve on myself. Work on my willpower and probably my mental state.</p>
+<h1 id="mcetoc_1j36u9ivnr">Where will I be?</h1>
+<p>To be honest, I have no clue where I'll end up. Hopefully somewhere better where I'll receive better support and better work-life balance, but I'm not too optimistic.</p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>BeamNG Linux Modding</title>
+        <author>
+            <name>Jefferson Tan</name>
+        </author>
+        <link href="https://jeffersontan.xyz/beamng-linux-modding/"/>
+        <id>https://jeffersontan.xyz/beamng-linux-modding/</id>
+            <category term="Linux"/>
+            <category term="Games"/>
+            <category term="BeamNG"/>
+
+        <updated>2024-07-18T11:08:10+07:00</updated>
+            <summary>
+                <![CDATA[
+                    <p>Mainly writing this because I'm very bored at work lol.</p>
+
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>Mainly writing this because I'm very bored at work lol.</p>
+
+<p>If you want to skip all the crap, feel free to jump to section 2.</p>
+<hr>
+<div class="post__toc">
+<h3>Table of Contents</h3>
+<ul>
+<li><a href="#mcetoc_1i320nh0g12">What is Proton?</a>
+<ul>
+<li><a href="#mcetoc_1i3219b3015">Why does it matter?</a></li>
+</ul>
+</li>
+<li><a href="#mcetoc_1i32ae26f1q">Actually installing the mods</a></li>
+</ul>
+</div>
+<h1 id="mcetoc_1i320nh0g12">What is Proton?</h1>
+<p>Now for those who are not familiar with Linux in the first place, we need to learn about Proton first. Well, usually if you want to play a game on Windows, you just press start. However, games aren't usually made with Linux in mind (especially for more popular titles). This is where Proton comes in.</p>
+<p>What is it you may ask? In simple terms, Proton is a compatibility layer that allows Windows programs to run on Linux and it works by translating Windows calls and APIs into something that Linux understands. It is actually based off a project called WINE (which funnily enough stands for WINE is not an emulator) that has patches and libraries added from Valve to improve performance for games.</p>
+<h2 id="mcetoc_1i3219b3015">Why does it matter?</h2>
+<p>To make Windows games and programs work, Proton needs to create a "prefix" which is a small sandboxed environment that Windows programs run. Usually this prefix contains folder structures that looks similar to a Windows install but with much less stuff in them because Windows programs expect certain folders to exist at a certain location.</p>
+<p>If you're using Steam (which I assume you do), this prefix is usually located in this path:</p>
+<pre class="language-bash"><code>/home/$USER/.local/share/Steam/steamapps/compatdata/</code></pre>
+<p>It contains prefixes for all of your Steam games that requires Proton to run. For BeamNG specifically, it's located in a folder called "284160".</p>
+<h1 id="mcetoc_1i32ae26f1q">Actually installing the mods</h1>
+<p>From here on, the process for installing mods for BeamNG should be similar to how you install it on Windows.</p>
+<p>First, we head over to BeamNG's prefix folder:</p>
+<pre class="language-bash"><code># Replace $USER with your username, of course
+/home/$USER/.local/share/Steam/steamapps/compatdata/284160/pfx/drive_c</code></pre>
+<p>In the drive_c folder, you'll notice a few familiar folders:</p>
+<figure class="post__image post__image--center" ><img decoding="auto" loading="lazy" src="https://jeffersontan.xyz/media/posts/3/Screenshot-from-2024-07-18-14-13-44.png" alt="A picture of the folder structure inside the prefix." width="980" height="180" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://jeffersontan.xyz/media/posts/3/responsive/Screenshot-from-2024-07-18-14-13-44-xs.webp 640w ,https://jeffersontan.xyz/media/posts/3/responsive/Screenshot-from-2024-07-18-14-13-44-sm.webp 768w ,https://jeffersontan.xyz/media/posts/3/responsive/Screenshot-from-2024-07-18-14-13-44-md.webp 1024w ,https://jeffersontan.xyz/media/posts/3/responsive/Screenshot-from-2024-07-18-14-13-44-lg.webp 1366w ,https://jeffersontan.xyz/media/posts/3/responsive/Screenshot-from-2024-07-18-14-13-44-xl.webp 1600w ,https://jeffersontan.xyz/media/posts/3/responsive/Screenshot-from-2024-07-18-14-13-44-2xl.webp 1920w">
+<figcaption >Windows system folder structure</figcaption>
+</figure>
+<p>Next, we'll navigate to this path:</p>
+<pre class="language-bash"><code>/home/$USER/.steam/steam/steamapps/compatdata/284160/pfx/drive_c/users/steamuser/AppData/Local/BeamNG.drive/</code></pre>
+<p>If you've played previous versions of BeamNG before, you'll notice a few folders like this:</p>
+<figure ><figure class="post__image post__image--center"><img decoding="auto" loading="lazy"  src="https://jeffersontan.xyz/media/posts/3/Screenshot-from-2024-07-18-17-00-45.png" alt="Folders of different BeamNG versions" width="642" height="148" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://jeffersontan.xyz/media/posts/3/responsive/Screenshot-from-2024-07-18-17-00-45-xs.webp 640w ,https://jeffersontan.xyz/media/posts/3/responsive/Screenshot-from-2024-07-18-17-00-45-sm.webp 768w ,https://jeffersontan.xyz/media/posts/3/responsive/Screenshot-from-2024-07-18-17-00-45-md.webp 1024w ,https://jeffersontan.xyz/media/posts/3/responsive/Screenshot-from-2024-07-18-17-00-45-lg.webp 1366w ,https://jeffersontan.xyz/media/posts/3/responsive/Screenshot-from-2024-07-18-17-00-45-xl.webp 1600w ,https://jeffersontan.xyz/media/posts/3/responsive/Screenshot-from-2024-07-18-17-00-45-2xl.webp 1920w"></figure>
+<figcaption >Folders named after the game's versions</figcaption>
+</figure>
+<p>Then, open the folder for the latest version of the game and that's where your mods folder resides. You can then simply copy-paste or drag and drop your mods in the folder.</p>
+<blockquote>
+<p>Wait, does this mean I can just migrate my mods from Windows?</p>
+</blockquote>
+<p>Yep. You can copy all the mods you had from Windows if you're dual-booting Linux, or better yet, you can create a symlink so you don't have a bunch of duplicate files eating precious disk space.</p>
+<h1>Conclusion</h1>
+<p>To summarise everything, installing mods for BeamNG in Linux isn't too different from Windows. The mods folder is located in a slightly different location and you can simply copy your desired mods into the folder.</p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>Added Umami!</title>
+        <author>
+            <name>Jefferson Tan</name>
+        </author>
+        <link href="https://jeffersontan.xyz/added-umami/"/>
+        <id>https://jeffersontan.xyz/added-umami/</id>
+
+        <updated>2024-07-16T16:09:44+07:00</updated>
+            <summary>
+                <![CDATA[
+                    <p>After what seems like forever, I finally decided to post something for the first time on my blogpost.</p>
+<p>Before we get into this post, I'd just like to interject for a moment. <span style="text-decoration: line-through;">What you're referring to as Linux, </span><span style="text-decoration: line-through;">is in fact, GNU/Linux</span> I am not affiliated by Umami in any way shape or form, I just find them neat.</p>
+
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>After what seems like forever, I finally decided to post something for the first time on my blogpost.</p>
+<p>Before we get into this post, I'd just like to interject for a moment. <span style="text-decoration: line-through;">What you're referring to as Linux, </span><span style="text-decoration: line-through;">is in fact, GNU/Linux</span> I am not affiliated by Umami in any way shape or form, I just find them neat.</p>
+<hr>
+<div class="post__toc">
+<h3>Table of Contents</h3>
+<ul>
+<li><a href="#mcetoc_1i2teo7fa68">What is Umami?</a></li>
+<li><a href="#mcetoc_1i2teo7fa69">Why Umami?</a></li>
+<li><a href="#mcetoc_1i2tg2f5u8u">Conclusion</a></li>
+<li><a href="#mcetoc_1i2tf120m6h">Links and References</a></li>
+</ul>
+</div>
+<h1 id="mcetoc_1i2teo7fa68">What is Umami?</h1>
+<p>So, what is this Umami thing anyways? Umami is a FOSS (Free and Open-Source) and privacy-focused web analytics uhh.. thing. It helps web admins view visitor data and whatnot for their websites.</p>
+<p>If you'd like to learn more <span style="text-decoration: line-through;">(and get a better explanation)</span>, you can check out their website <a href="https://umami.is/" target="_blank"  class="extlink extlink-icon-1"  rel="noopener noreferrer nofollow">here</a>.</p>
+<h1 id="mcetoc_1i2teo7fa69">Why Umami?</h1>
+<blockquote>
+<p>Why not just use Google Analytics or CloudFlare like any other sane person?</p>
+</blockquote>
+<p>Some of you may wonder why I chose this over any other analytics solution like Google Analytics. It's because I care about my privacy and the privacy of visitors like you guys and gals who visit this website, plus, I'm not a big fan of Google anyways.</p>
+<p>Another reason is that I can self-host Umami on my home server. I'll probably show my server some other time, but being able to self-host means that I control the data instead of some big corp. If you're curious, you can check out the analytics data over <a href="https://stats.jeffersontan.xyz/share/Dq1Qz7b4KYzxvSAb/jeffersontan.xyz" target="_blank"  class="extlink extlink-icon-1"  rel="noopener noreferrer nofollow">here</a>.</p>
+<h1 id="mcetoc_1i2tg2f5u8u">Conclusion</h1>
+<p>So in short, Umami is an analytics platform that's free and respects users' privacy. I chose it because I don't want to use Google and because I can host Umami myself on my own server.</p>
+<hr>
+<p>Do you guys think Umami is good? Or are there any better alternatives? Let me know, wait, you can't lol. I haven't added a comments system for this blog yet. But I'll probably add it eventually™. For now, there's not much to see here. Currently I don't have any other posts that I can promote but if you liked reading this then feel free to share this blog, I'd appreciate it.</p>
+<h1 id="mcetoc_1i2tf120m6h">Links and References</h1>
+<p>Here are all the important links in this page:</p>
+<ul>
+<li>Umami - <a href="https://umami.is/"  class="extlink extlink-icon-1"  rel="nofollow">https://umami.is/</a></li>
+<li>My analytics - <a href="https://stats.jeffersontan.xyz/share/Dq1Qz7b4KYzxvSAb/jeffersontan.xyz"  class="extlink extlink-icon-1"  rel="nofollow">https://stats.jeffersontan.xyz/share/Dq1Qz7b4KYzxvSAb/jeffersontan.xyz</a></li>
+</ul>
+            ]]>
+        </content>
+    </entry>
+</feed>

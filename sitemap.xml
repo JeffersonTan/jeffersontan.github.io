@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="https://jeffersontan.xyz/sitemap.xsl"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<url>
+<loc>https://jeffersontan.xyz/</loc>
+</url>
+<url>
+<loc>https://jeffersontan.xyz/added-umami/</loc>
+<lastmod>2024-07-18T17:18:33+07:00</lastmod>
+</url>
+<url>
+<loc>https://jeffersontan.xyz/beamng-linux-modding/</loc>
+<lastmod>2024-07-18T17:18:09+07:00</lastmod>
+<image:image>
+<image:loc>https://jeffersontan.xyz/media/posts/3/Screenshot-from-2024-07-18-14-13-44.png</image:loc>
+<image:title><![CDATA[A picture of the folder structure inside the prefix.]]></image:title>
+</image:image>
+<image:image>
+<image:loc>https://jeffersontan.xyz/media/posts/3/Screenshot-from-2024-07-18-17-00-45.png</image:loc>
+<image:title><![CDATA[Folders of different BeamNG versions]]></image:title>
+</image:image>
+</url>
+<url>
+<loc>https://jeffersontan.xyz/home/</loc>
+<lastmod>2024-05-01T03:01:34+07:00</lastmod>
+<image:image>
+<image:loc>https://jeffersontan.xyz/media/posts/1/1emfdh1yqk741.png</image:loc>
+<image:title><![CDATA[Two captions with images under it. First one reads "How I started the decade:" with a picture of a Windows Blue Screen of Death, and "How I am finishing the decade:" with a picture of a Linux kernel panic.]]></image:title>
+</image:image>
+<image:image>
+<image:loc>https://jeffersontan.xyz/media/posts/1/Screenshot-from-2024-04-29-02-12-24.png</image:loc>
+<image:title><![CDATA[]]></image:title>
+</image:image>
+<image:image>
+<image:loc>https://jeffersontan.xyz/media/posts/1/317011511-249a30c6-4202-4994-a756-3a1e0ef99d5f.png</image:loc>
+<image:title><![CDATA[]]></image:title>
+</image:image>
+<image:image>
+<image:loc>https://jeffersontan.xyz/media/posts/1/screenshot_2023-07-05_02-37-40-2.png</image:loc>
+<image:title><![CDATA[A modified fictional minivan from a game called BeamNG.drive. It in dark red and it also has large wheels, a roof box, custom bodykit, and window tints.]]></image:title>
+</image:image>
+</url>
+<url>
+<loc>https://jeffersontan.xyz/life-update-1/</loc>
+<lastmod>2025-08-22T01:52:42+07:00</lastmod>
+</url>
+</urlset>
